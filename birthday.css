@@ -1,0 +1,393 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff5f7;
+    color: #704b59;
+    text-align: center;
+}
+
+.header {
+    padding: 45px 20px 10px;
+}
+
+.small-title {
+    color: #c17b91;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #b85f7c;
+    margin: 15px 0;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #9c7582;
+}
+
+/* BUKET BUNGA */
+
+.bouquet-section {
+    padding: 25px 15px;
+}
+
+.bouquet {
+    position: relative;
+    width: 340px;
+    height: 350px;
+    margin: 10px auto;
+}
+
+.flowers {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    height: 230px;
+    z-index: 2;
+}
+
+.flower {
+    position: absolute;
+    font-size: 55px;
+    filter: drop-shadow(2px 4px 3px #d8b3be);
+    animation: flowerMove 3s ease-in-out infinite;
+}
+
+.f1 { left: 35px; top: 80px; }
+.f2 { left: 90px; top: 35px; }
+.f3 { left: 145px; top: 75px; }
+.f4 { left: 195px; top: 35px; }
+.f5 { left: 245px; top: 85px; }
+.f6 { left: 105px; top: 115px; }
+.f7 { left: 195px; top: 120px; }
+
+.f2 { animation-delay: .3s; }
+.f3 { animation-delay: .6s; }
+.f4 { animation-delay: .9s; }
+
+@keyframes flowerMove {
+    0%, 100% { transform: rotate(-5deg) translateY(0); }
+    50% { transform: rotate(5deg) translateY(-7px); }
+}
+
+.leaves {
+    position: absolute;
+    top: 175px;
+    left: 110px;
+    font-size: 75px;
+    z-index: 1;
+}
+
+.wrapping {
+    position: absolute;
+    bottom: 5px;
+    left: 70px;
+    width: 200px;
+    height: 175px;
+    background: linear-gradient(135deg, #f6b8c9, #e58ca9);
+    clip-path: polygon(0 0, 100% 0, 75% 100%, 25% 100%);
+    border-radius: 10px;
+    z-index: 3;
+}
+
+.ribbon {
+    position: absolute;
+    bottom: 48px;
+    left: 75px;
+    font-size: 48px;
+}
+
+/* AMPLOP DI ATAS BUKET */
+
+.envelope {
+    position: absolute;
+    top: 185px;
+    left: 125px;
+    width: 90px;
+    height: 75px;
+    border: 2px solid #d68da6;
+    border-radius: 8px;
+    background: #fff0f4;
+    z-index: 5;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #b8758c55;
+    transition: .3s;
+}
+
+.envelope span {
+    display: block;
+    font-size: 32px;
+}
+
+.envelope small {
+    font-size: 10px;
+    color: #a85876;
+}
+
+.envelope:hover {
+    transform: translateY(-8px) rotate(-5deg);
+}
+
+.click-hint {
+    font-size: 13px;
+    color: #bc7890;
+    margin: 5px;
+}
+
+.style-picker {
+    margin: 20px;
+}
+
+.style-picker select {
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #e6b3c3;
+    background: white;
+    color: #9c536d;
+}
+
+/* FORM SURAT */
+
+.editor, .reply-section {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d9a7b522;
+}
+
+.editor h2, .reply-section h2 {
+    color: #b85f7c;
+    margin-bottom: 12px;
+}
+
+.editor p, .reply-section p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-size: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #edc7d3;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #c87995;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.save-button, .reply-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+    background: #d98da7;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.save-button:hover, .reply-button:hover {
+    background: #b85f7c;
+    transform: translateY(-2px);
+}
+
+/* ANIMASI SURAT */
+
+.letter-area {
+    display: none;
+    padding: 30px 15px;
+}
+
+.letter-area.show {
+    display: block;
+}
+
+.letter-paper {
+    max-width: 420px;
+    margin: auto;
+    padding: 35px 25px;
+    background: #fffdf5;
+    border: 1px solid #f1d9c9;
+    border-radius: 5px;
+    box-shadow: 0 10px 35px #9f697733;
+    animation: openPaper .8s ease;
+}
+
+@keyframes openPaper {
+    from {
+        opacity: 0;
+        transform: translateY(60px) scale(.8) rotateX(-20deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotateX(0);
+    }
+}
+
+.letter-paper h2 {
+    color: #c16f8b;
+    margin: 15px 0;
+}
+
+.receiver-name {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.letter-content {
+    line-height: 1.9;
+    white-space: pre-wrap;
+    text-align: left;
+    font-size: 15px;
+    margin: 20px 0;
+}
+
+.sender-name {
+    text-align: right;
+    margin-top: 25px;
+    font-style: italic;
+}
+
+.letter-decoration {
+    font-size: 23px;
+}
+
+.close-button {
+    padding: 10px 20px;
+    background: #edc0ce;
+    color: #78485a;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* BALASAN */
+
+.reply-section textarea {
+    min-height: 110px;
+}
+
+.reply-result {
+    margin-top: 20px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+footer {
+    padding: 30px;
+    font-size: 12px;
+    color: #bb8194;
+}
+
+/* PILIHAN GAYA BUKET */
+
+.bouquet.sunshine .wrapping {
+    background: linear-gradient(135deg, #f6d88e, #e9b75e);
+}
+
+.bouquet.lavender .wrapping {
+    background: linear-gradient(135deg, #d4b5e8, #a98bc8);
+}
+
+.bouquet.sunshine .envelope {
+    background: #fff8df;
+    border-color: #e7c66d;
+}
+
+.bouquet.lavender .envelope {
+    background: #f5edff;
+    border-color: #b69bd7;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .bouquet {
+        transform: scale(.9);
+        transform-origin: top center;
+        margin-bottom: -25px;
+    }
+
+    .editor, .reply-section {
+        margin: 20px 15px;
+        padding: 22px;
+    }
+}
+
+
+/* EFEK KELopak BUNGA */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 10;
+    pointer-events: none;
+    animation: fallingPetal linear forwards;
+}
+
+@keyframes fallingPetal {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* TAMPILAN LINK DAN BALASAN */
+
+#shareResult {
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+#shareResult a {
+    color: #b85f7c;
+}
+
+.reply-result {
+    overflow-wrap: anywhere;
+}
+
+.letter-paper {
+    transform-origin: top center;
+}

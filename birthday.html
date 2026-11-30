@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Letter | Birthday Gift</title>
+    <link rel="stylesheet" href="birthday.css">
+</head>
+<body>
+
+    <header class="header">
+        <p class="small-title">A SPECIAL GIFT FOR YOU</p>
+        <h1>Bloom & Letter 🌷</h1>
+        <p class="subtitle">
+            Sebuah buket bunga dengan surat kecil yang penuh cerita.
+        </p>
+    </header>
+
+    <main>
+
+        <!-- BUKET BUNGA -->
+        <section class="bouquet-section">
+
+            <div class="bouquet" id="bouquet">
+
+                <div class="flowers" id="flowers">
+                    <span class="flower f1">🌷</span>
+                    <span class="flower f2">🌸</span>
+                    <span class="flower f3">🌹</span>
+                    <span class="flower f4">🌼</span>
+                    <span class="flower f5">🌷</span>
+                    <span class="flower f6">🌸</span>
+                    <span class="flower f7">🌹</span>
+                </div>
+
+                <div class="leaves">🌿</div>
+
+                <div class="wrapping">
+                    <div class="ribbon">🎀</div>
+                </div>
+
+                <!-- AMPLOP DI ATAS BUKET -->
+                <button class="envelope" id="openLetter"
+                    aria-label="Buka surat ulang tahun">
+                    <span>💌</span>
+                    <small>Open me</small>
+                </button>
+
+            </div>
+
+            <p class="click-hint">
+                ✨ Tekan amplop untuk membuka suratmu ✨
+            </p>
+
+            <div class="style-picker">
+                <label for="flowerStyle">Pilih gaya buket:</label>
+                <select id="flowerStyle">
+                    <option value="romantic">Romantic Pink 🌷</option>
+                    <option value="sunshine">Sunshine Yellow 🌻</option>
+                    <option value="lavender">Lavender Dream 💜</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- FORM MEMBUAT SURAT -->
+        <section class="editor">
+            <h2>💌 Buat Surat Ucapanmu</h2>
+            <p>Isi surat kecil ini untuk seseorang yang spesial.</p>
+
+            <form id="letterForm">
+
+                <label for="sender">Dari siapa?</label>
+                <input type="text" id="sender"
+                    placeholder="Masukkan nama pengirim" required>
+
+                <label for="receiver">Untuk siapa?</label>
+                <input type="text" id="receiver"
+                    placeholder="Masukkan nama penerima" required>
+
+                <label for="message">Isi ucapan ulang tahun</label>
+                <textarea id="message" rows="5"
+                    placeholder="Tuliskan kata-kata terbaikmu di sini..."
+                    required></textarea>
+
+                <button type="submit" class="save-button">
+                    Simpan Surat 💗
+                </button>
+
+                <button type="button" id="shareBouquet" class="reply-button">
+                    Buat Link Buket 💌
+                </button>
+
+<p id="shareResult"></p>
+
+            </form>
+        </section>
+
+        <!-- SURAT YANG TERBUKA -->
+        <section class="letter-area" id="letterArea">
+
+            <div class="letter-paper" id="letterPaper">
+
+                <div class="letter-decoration">🌸 💗 🌸</div>
+
+                <h2>Happy Birthday!</h2>
+
+                <p class="receiver-name" id="showReceiver">
+                    Dear Someone
+                </p>
+
+                <p class="letter-content" id="showMessage">
+                    Isi surat akan muncul di sini.
+                </p>
+
+                <p class="sender-name" id="showSender">
+                    With love,
+                </p>
+
+                <div class="letter-decoration">💐</div>
+
+                <button id="closeLetter" class="close-button">
+                    Tutup Surat
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- BAGIAN BALASAN -->
+        <section class="reply-section">
+
+            <h2>🌷 Sebuah Balasan?</h2>
+
+            <p>
+                Jika kamu menerima buket ini,
+                tinggalkan pesan kecil sebagai balasannya.
+            </p>
+
+            <textarea id="replyMessage"
+                placeholder="Tulis balasanmu di sini..."></textarea>
+
+            <button id="sendReply" class="reply-button">
+                Kirim Balasan 💌
+            </button>
+
+            <div id="replyResult" class="reply-result"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Made with love ♡ Bloom & Letter by.viyantri
+    </footer>
+
+    <script src="birthday.js"></script>
+
+</body>
+</html>
+
